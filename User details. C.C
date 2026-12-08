@@ -1,6 +1,5 @@
-//Single line comment
-//Program to display user details
-/*
+
+/*Program to display user details
 Author: Bildad Kiniti
 Registration number: BCS-03-0135/2026
 Description: User details program
