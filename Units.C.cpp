@@ -1,6 +1,5 @@
-//Single line comment
-//Program to display academic units offered this semester
-/*
+
+/*Program to display academic units offered this semester
 Author: Bildad Kiniti
 Registration number: BCS-03-0135/2026
 Description: BCS units program.
